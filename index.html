@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyblockdle</title>
+    <link rel="shortcut icon" href="images/skyblock/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="guessDiv">
+        <p>Guess today's</p>
+        <p id="guessTitle">Hypixel Skyblock map!</p>
+    </div>
+
+    <div class="changeGameDiv">
+        <select id="selectGame">
+            <option value="skyblock">Skyblock</option>
+            <option value="isaac">Isaac</option>
+        </select>
+    </div>
+
+    <div class="searchDiv">
+        <input type="text" id="searchIsland" placeholder="Type name...">
+        <button id="checkBTN">➤</button>
+        <div id="searchDropDown">
+            <ul id="searchList"></ul>
+        </div>
+    </div>
+
+    <div class="types"></div>
+
+    <div class="cards"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
